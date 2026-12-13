@@ -11,7 +11,7 @@
 
 Browse shows, movies and music like a streaming service, with Top 10s, trailers, new releases and what's coming soon, then request in one tap. Family and friends can request too, and you approve or let it run.
 
-HolyArrs finds the best release from your sources, sends it to qBittorrent, SABnzbd or the downloader you already run, grabs subtitles, renames and files it, and Plex, Jellyfin or Emby picks it up. It also has a calendar of upcoming episodes, import from your existing Sonarr and Radarr, TRaSH guide sync, Plex watchlist requests and 16 languages.
+HolyArrs finds the best release from your sources, sends it to qBittorrent, SABnzbd or the downloader you already run, grabs subtitles, renames and files it, and Plex, Jellyfin or Emby picks it up. It also has a calendar of upcoming episodes, import from your existing Sonarr and Radarr, TRaSH guide sync, Plex watchlist requests and 75 languages.
 
 About 16 MB to download and about 95 MiB of RAM idle, with no OS inside.
 
