@@ -94,7 +94,10 @@ https://raw.githubusercontent.com/HolyArrs/HolyArrs-Templates/main/templates/hol
 | Allowed host names | `HOLYARRS_ALLOWED_HOSTS` | | Optional. Names you open HolyArrs by besides its IP, for example `tower.local` |
 | PUID / PGID | | `99` / `100` | The user and group HolyArrs runs as (advanced) |
 | UMASK | | `022` | `002` lets the group write (advanced) |
-| TZ | | `America/New_York` | Your time zone (advanced) |
+
+There is no time zone setting: HolyArrs uses the one Unraid gives every container, from **Settings > Date and Time**.
+
+**Installed before 13 December 2026?** Your container still has the old `TZ` entry. Edit the container, open **Show more settings**, remove **TZ** (clearing the box is not enough) and press **Apply**.
 
 <a id="tips"></a>
 ## 💡 Unraid tips
